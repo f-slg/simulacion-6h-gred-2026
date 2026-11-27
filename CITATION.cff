@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo así."
+title: "Simulación en mesa: las primeras seis horas de respuesta ante un evento peligroso"
+type: dataset
+authors:
+  - family-names: "Salas Guerrero"
+    given-names: "Ronald Fabricio"
+date-released: 2026-11-27
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/f-slg/simulacion-6h-gred-2026"
+keywords: [gestión de riesgos, simulación, KoboToolbox, emergencias, Ecuador]
