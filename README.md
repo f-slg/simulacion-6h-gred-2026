@@ -8,7 +8,7 @@ Presentado en el *II Congreso en Gestión de Riesgos en Emergencias y Desastres*
 
 ## Qué es
 
-Un ejercicio de simulación en mesa (*tabletop*) de 140 minutos. Cada mesa dirige un hospital ficticio durante las primeras seis horas de un evento distinto (sismo, ceniza volcánica, aluvión, incendio, apagón con ciberataque), comprimidas en cuatro bloques:
+Un ejercicio de simulación en mesa (*tabletop*) de 120 minutos, en dos partes separadas por un refrigerio. Cada mesa dirige un hospital ficticio durante las primeras seis horas de un evento distinto (sismo, ceniza volcánica, aluvión, incendio, apagón con ciberataque), comprimidas en cuatro bloques:
 
 | Bloque | Horas | Producto |
 |---|---|---|
